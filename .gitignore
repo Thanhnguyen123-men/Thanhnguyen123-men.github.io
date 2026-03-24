@@ -205,3 +205,15 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+# --- KHOẢN MỤC RIÊNG CỦA ඞ ---
+# Chặn tuyệt mật Webhook và Token
+skibidi.json
+/skibidi/
+token.txt
+config.json
+
+# Chặn file build nặng từ App tự chế
+*.exe
+*.msi
+# Chặn log từ bot
+*.log
