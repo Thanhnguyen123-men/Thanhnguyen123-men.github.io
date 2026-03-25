@@ -1,4 +1,4 @@
-# 🚀 Among Sus Studio - Thanhnguyen123-men ඞ
+# 🚀 Among Sus Studio - Thanhnguyen
 
 ![Python](https://img.shields.io/badge/Python-3.13.9-blue?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Very_Sus-red)
@@ -21,10 +21,10 @@ Nơi lưu trữ các sản phẩm "nấu" từ Python 3.13.9 và đóng gói b�
 
 ---
 
-## 📡 Thông tin Phi thuyền
-* **Cộng đồng:** 112 Crewmates.
+## 📡 Thông tin Về Server
+* **Cộng đồng:** 112 Members.
 * **Trụ sở:** [thanhnguyen123-men.github.io](https://thanhnguyen123-men.github.io/)
-* **Discord:** [Gia nhập ngay ඞ](https://discord.gg/z3cHM4ntCj)
+* **Discord:** [Gia nhập ngay ](https://discord.gg/z3cHM4ntCj)
 
 ---
-> "Tôi biết cái Badge Dev đã bị remove, nhưng tôi thích thì tôi gắn thôi :)" - **Thanhnguyen123-men**
+> "Tôi biết cái Badge Dev đã bị remove, nhưng tôi thích thì tôi gắn thôi :)" - **Thanhnguyen**
